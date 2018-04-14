@@ -1,0 +1,5 @@
+* News
+
+** New in Version 0.1.13
+- enhancement: add =GEN-RGBSPACE-CHANGER= which is for changing RGB working spaces.
+- bug fix: Build fails in SBCL 32 bit. [[https://github.com/privet-kitty/dufy/issues/6][#6]]
