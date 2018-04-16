@@ -1,11 +1,11 @@
 * News
 
-** New in Version 0.1.14
+** New in version 0.1.14
 - enhancement: add =approximate-spectrum= which returns a piecewise linearization of a given spectrum.
 - enhancement: =spectrum-to-xyz= can now take the range and the sample interval of wavelength as optional arguments.
 - enhancement: =gen-spectrum= can now take not only =(simple-array double-float (*))= but also sequence of double-floats as spectral data.
 - optimization: faster matrix operations.
 
-** New in Version 0.1.13
+** New in version 0.1.13
 - enhancement: add =gen-rgbspace-changer= which is for changing RGB working spaces.
 - bug fix: Build fails in SBCL 32 bit. [[https://github.com/privet-kitty/dufy/issues/6][#6]]
