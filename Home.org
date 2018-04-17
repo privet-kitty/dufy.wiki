@@ -1,5 +1,12 @@
 * News
 
+#+BEGIN_COMMENT
+** New in version 0.2.0
+- *important incompatible change*: The term =hex= is changed to =int=: e.g. All =hex-to-= / =-to-hex= converters are now =int-to-= / =-to-int= instead.
+- incompatible change: =gen-cat-function= and =def-cat-function= don't take &optional arguments but &key arguments now.
+- enhancemnet: =gen-cat-function=, =def-cat-function= can now take not only XYZ but also xyY, L*a*b*, L*u*v*, LCHab and LCHuv as target.
+#+END_COMMENT
+
 ** New in version 0.1.14
 - enhancement: add =approximate-spectrum= which returns a piecewise linearization of a given spectrum.
 - enhancement: =spectrum-to-xyz= can now take the range and the sample interval of wavelength as optional arguments.
