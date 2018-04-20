@@ -5,6 +5,7 @@
 - *major incompatible change*: The term =hex= is changed to =int=: e.g. All =hex-to-= / =-to-hex= converters are now =int-to-= / =-to-int= instead.
 - incompatible change: =gen-cat-function= and =def-cat-function= don't take &optional arguments but &key arguments now.
 - incompatible change: Now the default value of =:clamp= argument of all the =-to-qrgb= functions is =T=, which was =nil= before.
+- incompatible change: change the function =max-chroma= to =max-chroma-in-mrd=.
 - enhancement: =gen-cat-function=, =def-cat-function= can now take not only XYZ but also xyY, L*a*b*, L*u*v*, LCHab and LCHuv as target.
 #+END_COMMENT
 
