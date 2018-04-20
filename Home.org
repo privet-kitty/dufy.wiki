@@ -8,6 +8,7 @@
 - incompatible change: change the function name =max-chroma= to =max-chroma-in-mrd=.
 - incompatible change: add the suffix =-illum-c= to all the Munsell converters whose illuminant is C: =mhvc-to-lchab-illum-c=, =munsell-to-lchab-illum-c=, =lchab-to-mhvc-illum-c=, =lchab-to-munsell-illum-c=
 - enhancement: =gen-cat-function=, =def-cat-function= can now take not only XYZ but also xyY, L*a*b*, L*u*v*, LCHab and LCHuv as target.
+- optimization: faster conversion between Munsell and LCHab than before
 #+END_COMMENT
 
 ** New in version 0.1.14
