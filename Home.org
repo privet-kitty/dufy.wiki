@@ -1,15 +1,14 @@
 * News
 
-#+BEGIN_COMMENT
 ** New in version 0.2.0
 - *major incompatible change*: The term =hex= is changed to =int=: e.g. All =hex-to-= / =-to-hex= converters are now =int-to-= / =-to-int= instead.
-- incompatible change: =gen-cat-function= and =def-cat-function= don't take &optional arguments but &key arguments now.
+- incompatible change: =gen-cat-function= and =def-cat-function= don't take /&optional/ arguments but /&key/ arguments now.
 - incompatible change: Now the default value of =:clamp= argument of all the =-to-qrgb= functions is =T=, which was =nil= before.
 - incompatible change: change the function name =max-chroma= to =max-chroma-in-mrd=.
 - incompatible change: add the suffix =-illum-c= to all the Munsell converters whose illuminant is C: =mhvc-to-lchab-illum-c=, =munsell-to-lchab-illum-c=, =lchab-to-mhvc-illum-c=, =lchab-to-munsell-illum-c=
 - enhancement: =gen-cat-function=, =def-cat-function= can now take not only XYZ but also xyY, L*a*b*, L*u*v*, LCHab and LCHuv as target.
+- improvement: The LCHab-to-Munsell converter works better, if an achromatic color is given. Besides, the action can now be specified with =:if-reach-max= argument if inversion fails.
 - optimization: faster conversion between Munsell and LCHab than before
-#+END_COMMENT
 
 ** New in version 0.1.14
 - enhancement: add =approximate-spectrum= which returns a piecewise linearization of a given spectrum.
