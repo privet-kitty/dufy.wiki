@@ -1,4 +1,3 @@
-# Munsell Color System
 You can deal with the Munsell color system in the same way as other color spaces:
 
     * (dufy:munsell-to-xyz "3.2R 4.5/6.1")
