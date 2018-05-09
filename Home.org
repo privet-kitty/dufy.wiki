@@ -1,5 +1,11 @@
 * News
 
+** New in version 0.2.2
+- modularization: dufy is splitted into several independent modules: =dufy-core=, =dufy-munsell=, =dufy-extra-data=, etc. You can use the main package =dufy= in the same way as before.
+- bug fix: Wrong illuminant in wide-gamut RGB space [[https://github.com/privet-kitty/dufy/issues/9][#9]]
+- enhancement: add illuminant series F (by wasserwerk)
+- add an example module `dufy-examples`
+
 ** New in version 0.2.0
 - *major incompatible change*: The term =hex= is changed to =int=: e.g. All =hex-to-= / =-to-hex= converters are now =int-to-= / =-to-int= instead.
 - incompatible change: =gen-cat-function= and =def-cat-function= don't take /&optional/ arguments but /&key/ arguments now.
