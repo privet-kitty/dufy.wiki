@@ -5,9 +5,8 @@
 - *major incompatible change*: Now all converters don't use /&optional/ arguments but /&key/ arguments.
 - incompatible change: =make-illuminant= doesn't receive =xy= values but =XYZ= values.
 - incompatible change: =def-cat-function= -> =define-cat-function=
-- enhancement:  =defconverter= macro is introduced, which generates a converter function between two arbitrary color spaces automatically.
 - enhancement: Now =hsv= and =hsl= converters can handle a non-normal RGB space.
-- enhancement: =quantize= and =dequantize= functions are exported, which (de)quantizes a single value.
+- enhancement: =quantize= and =dequantize= functions are introduced, which (de)quantizes a single value.
 - optimization: faster quantization and dequantization of RGB values
 #+END_COMMENT
 
