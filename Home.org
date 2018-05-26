@@ -1,5 +1,16 @@
 * News
 
+#+BEGIN_COMMENT
+** New in version 0.3.0
+- *major incompatible change*: Now all converters don't use /&optional/ arguments but /&key/ arguments.
+- incompatible change: =make-illuminant= doesn't receive =xy= values but =XYZ= values.
+- incompatible change: =def-cat-function= -> =define-cat-function=
+- enhancement:  =defconverter= macro is introduced, which generates a converter function between two arbitrary color spaces automatically.
+- enhancement: Now =hsv= and =hsl= converters can handle a non-normal RGB space.
+- enhancement: =quantize= and =dequantize= functions are exported, which (de)quantizes a single value.
+- optimization: faster quantization and dequantization of RGB values
+#+END_COMMENT
+
 ** New in version 0.2.2
 - modularization: dufy is splitted into several independent modules: =dufy-core=, =dufy-munsell=, =dufy-extra-data=, etc. You can use the main package =dufy= in the same way as before.
 - bug fix: Wrong illuminant in wide-gamut RGB space [[https://github.com/privet-kitty/dufy/issues/9][#9]]
