@@ -1,5 +1,3 @@
-* News
-
 ** New in version 0.2.2
 - modularization: dufy is splitted into several independent modules: =dufy-core=, =dufy-munsell=, =dufy-extra-data=, etc. You can use the main package =dufy= in the same way as before.
 - bug fix: Wrong illuminant in wide-gamut RGB space [[https://github.com/privet-kitty/dufy/issues/9][#9]]
