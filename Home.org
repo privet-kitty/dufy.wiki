@@ -3,8 +3,8 @@
 #+BEGIN_COMMENT
 ** New in version 0.2.5
 - rename: packed RGB (to an integer) is now called =rgbpack= (formerly =int=)
-- enhancement: add RGBA: =rgba= (gamma-corrected RGBA), =qrgba= (quantized RGBA) , =rgbapack= (packed RGBA)
-- enhancement: add several illuminants to =dufy-extra-data= package: FL 3.x series, illuminant B, several gas discharge
+- enhancement: add RGBA: =rgba= (gamma-corrected RGBA), =qrgba= (quantized RGBA) , =rgbapack= (packed RGBA). Byte-order can be ARGB or RGBA.
+- enhancement: add several predefined illuminants to =dufy-extra-data= package: FL 3.x series, illuminant B, several gas discharge lamps
 - enhancement: add CMC l:c delta-E
 - minor bugfixes
 #+END_COMMENT
