@@ -42,7 +42,7 @@ The hue of of `mhvc` is a circle group: i.e. hues outside the interval [0, 40] a
 ;; => "0.00R 4.50/6.10"
 ```
 
-There are some more points to remember: First, since the [Munsell renotation data](https://www.rit.edu/cos/colorscience/rc_munsell_renotation.php) is measured not with illuminant D65, but with C, the converters like `mhvc-to-xyz` do the (Bradford) transformation from C to D65. If you want to use a direct converter with illuminant C, for e.g. accuracy or efficiency, the converters with suffix `-illum-c` are available under illuminant C: `munsell-to-lchab-illum-c`, `lchab-to-munsell-illum-c`, `mhvc-to-lchab-illum-c`, `lchab-to-mhvc-illum-c`, `munsell-to-xyz-illum-c`, `mhvc-to-xyz-illum-c`. 
+There are some more points to remember: First, since the [Munsell renotation data](https://www.rit.edu/cos/colorscience/rc_munsell_renotation.php) is measured not with illuminant D65, but with C, the converters like `mhvc-to-xyz` do the (Bradford) transformation from C to D65. If you want to use a direct converter with illuminant C, for e.g. accuracy or efficiency, the converters with suffix `-illum-c` are available under illuminant C: `munsell-to-lchab-illum-c`, `lchab-to-munsell-illum-c`, `mhvc-to-lchab-illum-c`, `lchab-to-mhvc-illum-c`, `munsell-to-xyz-illum-c`, `mhvc-to-xyz-illum-c`, `xyz-to-mhvc-illum-c`, `xyz-to-munsell-illum-c`. 
 
 Second, if you want to know the gamut of the Munsell renotation data, you can find the maximum chroma for a given hue and value by `max-chroma-in-mrd`:
 
