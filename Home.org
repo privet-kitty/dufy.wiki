@@ -5,6 +5,7 @@
 - enhancement: add RGBA space: =rgba= (gamma-corrected RGBA), =qrgba= (quantized RGBA) , =rgbapack= (packed RGBA). Byte-order can be ARGB or RGBA.
 - enhancement: add several predefined illuminants to =dufy-extra-data= package: FL 3.x series, illuminant B, several gas discharge lamps.
 - enhancement: add CMC l:c delta-E
+- optimization: faster CIEDE2000 (=-deltae00= functions)
 - some minor bugfixes
 
 ** New in version 0.2.3
