@@ -1,5 +1,8 @@
 * News
 
+** New in version 0.2.7
+- add an example of processing spectral data
+
 ** New in version 0.2.6
 - rename: packed RGB is now called =rgbpack= (formerly =int=)
 - enhancement: add RGBA space: =rgba= (gamma-corrected RGBA), =qrgba= (quantized RGBA) , =rgbapack= (packed RGBA). Byte-order can be ARGB or RGBA.
