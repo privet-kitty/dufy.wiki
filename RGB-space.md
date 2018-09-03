@@ -1,6 +1,3 @@
-
-_This page is unfinished._
-
 ## Basics
 There are four representations of an RGB color in dufy:
 - `lrgb`: linear RGB. The range depends on RGB space but is typically [0, 1].
