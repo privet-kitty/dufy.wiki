@@ -54,7 +54,7 @@ All the following symbols are exported by `dufy-core` and reexported by `dufy`.
 	       (format t "||~A|~A|~A|[~F, ~F]|~%" var nil (dufy:rgbspace-bit-per-channel val) (dufy:rgbspace-lmin val) (dufy:rgbspace-lmax val)))))
 -->
 
-|Name|Symbol|Illuminant|Bits per chan.|Range of linear val.|
+|Name|Symbol|Illuminant|bpc|Range of linear val.|
 |---|---|---|---|---|
 |sRGB|+SRGB+|D65|8|[0.0, 1.0]|
 |Adobe RGB|+ADOBE+|D65|8|[0.0, 1.0]|
