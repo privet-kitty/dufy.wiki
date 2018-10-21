@@ -1,7 +1,7 @@
 * News
 
 ** New in version 0.2.9
--- Now dufy works on ABCL.
+- Now dufy works on ABCL.
 
 ** New in version 0.2.7
 - add an example of processing spectral data
