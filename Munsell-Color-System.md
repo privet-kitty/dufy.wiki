@@ -60,7 +60,7 @@ Second, if you want to know the gamut of the Munsell renotation data, you can fi
 ```
 
 ## Example of Munsell-to-RGB conversion
-Currently there's no single function to efficiently convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert (and invert) a Munsell color to ProPhoto RGB.
+Currently there's no single function to convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert (and invert) a Munsell color to ProPhoto RGB.
 ```lisp
 ;; Bradford transformation from C to D50
 (define-cat-function c-to-d50 dufy:+illum-c+ dufy:illum-d50)
