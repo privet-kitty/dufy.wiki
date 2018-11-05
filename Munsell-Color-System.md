@@ -60,23 +60,49 @@ Second, if you want to know the gamut of the Munsell renotation data, you can fi
 ```
 
 ## Example of Munsell-to-RGB conversion
-Currently there's no single function to convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert (and invert) a Munsell color to ProPhoto RGB.
+Currently there's no single function to convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert a Munsell color to sRGB (and invert it).
 ```lisp
-;; Bradford transformation from C to D50
-(define-cat-function c-to-d50 dufy:+illum-c+ dufy:illum-d50)
+;;;
+;;; Munsell -> sRGB (hex color)
+;;;
 
-(defun munsell-to-prophoto (munsell-string)
-  (multiple-value-call #'dufy:xyz-to-qrgb
-    (multiple-value-call #'c-to-d50
-      (dufy:munsell-to-xyz munsell-string))
-    :rgbspace dufy:+prophoto+))
+;; Defines a function for Bradford transformation from C to D65.
+(dufy:define-cat-function c-to-d65 dufy:+illum-c+ dufy:+illum-d65+)
+;; The following is equivalent:
+(dufy:define-cat-function c-to-d65 dufy:+illum-c+ (dufy:rgbspace-illuminant dufy:+srgb+))
 
-(munsell-to-prophoto "4.2R 5/8")
-;; => 130
-;;    90
-;;    77
-(munsell-to-prophoto "N 10")
-;; => 250
-;;    255
-;;    244
+(defun munsell-to-srgb (munsell-string)
+  (format nil "#~6,'0X"
+	  (multiple-value-call #'dufy:xyz-to-rgbpack
+	    (multiple-value-call #'c-to-d65
+	      (dufy:munsell-to-xyz munsell-string))
+	    :rgbspace dufy:+srgb+)))
+
+(munsell-to-srgb "4.2R 5/8")
+;; => "#B5615C"
+(munsell-to-srgb "N 0.1")
+;; => "#040404"
+
+
+;;;
+;;; sRGB (hex color) -> Munsell
+;;;
+
+
+(dufy:define-cat-function d65-to-c dufy:+illum-d65+ dufy:+illum-c+)
+
+(defun srgb-to-munsell (hex-string)
+  (multiple-value-call #'dufy:xyz-to-munsell
+    (multiple-value-call #'d65-to-c
+      (dufy:rgbpack-to-xyz
+       (parse-integer hex-string :radix 16 :start 1)
+       :rgbspace dufy:+srgb+))))
+
+(srgb-to-munsell "#B5615C")
+;; => "4.18R 5.00/8.03"
+(srgb-to-munsell "#040404")
+;; => "4.08P 0.10/0.03"
+;; (These are different from the initial Munsell Colors, which is,
+;; however, not due to dufy but to the quantization to 24-bit RGB.)
+
 ```
