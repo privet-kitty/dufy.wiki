@@ -58,3 +58,25 @@ Second, if you want to know the gamut of the Munsell renotation data, you can fi
 ;;    0.14933867420177885d0
 ;;    0.05430213863814263d0  ; extrapolated, since 24.1 > 24
 ```
+
+## Example of Munsell-to-RGB conversion
+Currently there's no single function to efficiently convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert (and invert) a Munsell color to ProPhoto RGB.
+```lisp
+;; Bradford transformation from C to D50
+(define-cat-function c-to-d50 dufy:+illum-c+ dufy:illum-d50)
+
+(defun munsell-to-prophoto (munsell-string)
+  (multiple-value-call #'dufy:xyz-to-qrgb
+    (multiple-value-call #'c-to-d50
+      (dufy:munsell-to-xyz munsell-string))
+    :rgbspace dufy:+prophoto+))
+
+(munsell-to-prophoto "4.2R 5/8")
+;; => 130
+;;    90
+;;    77
+(munsell-to-prophoto "N 10")
+;; => 250
+;;    255
+;;    244
+```
