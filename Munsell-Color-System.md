@@ -60,7 +60,7 @@ Second, if you want to know the gamut of the Munsell renotation data, you can fi
 ```
 
 ## Example of Munsell-to-RGB conversion
-Currently there's no single function to convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert a Munsell color to sRGB (and invert it).
+Currently there's no single function to convert a color between the Munsell Color space and an arbitrary RGB space. Below is an example to convert a Munsell color to sRGB hex code (and invert it).
 ```lisp
 ;;;
 ;;; Munsell -> sRGB (hex color)
