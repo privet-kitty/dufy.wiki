@@ -68,8 +68,6 @@ Currently there's no single function to convert a color between the Munsell Colo
 
 ;; Defines a function for Bradford transformation from C to D65.
 (dufy:define-cat-function c-to-d65 dufy:+illum-c+ dufy:+illum-d65+)
-;; The following is equivalent:
-(dufy:define-cat-function c-to-d65 dufy:+illum-c+ (dufy:rgbspace-illuminant dufy:+srgb+))
 
 (defun munsell-to-srgb (munsell-string)
   (format nil "#~6,'0X"
