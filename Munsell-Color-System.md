@@ -86,7 +86,6 @@ Currently there's no single function to convert a color between the Munsell Colo
 ;;; sRGB (hex color) -> Munsell
 ;;;
 
-
 (dufy:define-cat-function d65-to-c dufy:+illum-d65+ dufy:+illum-c+)
 
 (defun srgb-to-munsell (hex-string)
