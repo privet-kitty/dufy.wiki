@@ -1,7 +1,7 @@
 * News
 
 ** New in version 0.3.0
-- *major incompatible change*: The system names and package names use =/= instead of =-= as separator: e.g. =dufy-extra-data= -> =dufy/extra-data=. However, the old package names are left as nicknames.
+- *major incompatible change*: The system names and package names now use =/= instead of =-= as separator: e.g. =dufy-extra-data= -> =dufy/extra-data=. However, the old package names are left as nicknames.
 - minor incompatible change: Calculate the white points of (parts of) built-in standard illuminants with the same precision as CIE 15.3:2004. Specifically, the white points of illuminants A, B, C, and D are slightly changed.
 - bug fix: =hsl-to-rgb= previously returned a wrong result when it received a hue outside the interval [0, 360].
 
