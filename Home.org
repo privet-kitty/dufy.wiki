@@ -1,5 +1,8 @@
 * News
 
+** New in version 0.3.1
+- enhancement: better extrapolation of the Munsell Renotation Data
+
 ** New in version 0.3.0
 - *major incompatible change*: The system names and package names now use =/= instead of =-= as separator: e.g. =dufy-extra-data= -> =dufy/extra-data=. However, the old package names are left as nicknames.
 - minor incompatible change: The white points of (parts of) built-in standard illuminants are calculated with the same precision as CIE 15.3:2004. Specifically, the white points of illuminants A, B, C, and D are slightly changed.
