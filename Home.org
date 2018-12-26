@@ -6,7 +6,7 @@
 - rename: =optimal-spectrum1=, =optimal-spectrum2= to =optimal-spectrum-peak=, =optimal-spectrum-trough=
 - enhancement: users can inline all of the converters by explicitly declaring =inline=
 - enhancement: =make-cat= can take various types of objects as matrix.
-- optimization: faster CIEDE2000 and some other miscellaneous optimizations
+- optimization: faster CIEDE2000 and other miscellaneous optimizations
 
 ** New in version 0.3.1
 - enhancement: better extrapolation of the Munsell Renotation Data
