@@ -42,7 +42,7 @@ Most converters regard the implicit RGB space as sRGB. You can specify it explic
 ```
 
 ## Predefined RGB spaces
-All the following symbols are exported by `dufy-core` and reexported by `dufy`.
+All the following symbols are exported by `dufy/core` and reexported by `dufy`.
 
 <!--
 (do-external-symbols (var :dufy)
