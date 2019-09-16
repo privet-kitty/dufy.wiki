@@ -1,5 +1,8 @@
 * News
 
+** New in version 0.4.1
+- enhancement: add HSLuv and HPLuv color spaces (contributed by masonium)
+
 ** New in version 0.4.0
 - incompatible change: =gen-cat-function= and =define-cat-function= can now take only XYZ space as target
 - incompatible change: every slot of structures =rgbspace=, =illuminant=, =cat=, and =observer= are read-only
